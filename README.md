@@ -9,6 +9,50 @@ Dự án khảo sát ba loại đầu ra. **Phân loại** gán một nhãn cho 
 
 > Đã huấn luyện ExtraTrees trên 5 bộ ảnh và phân tích nhãn của 1 bộ định vị. Bộ UAV lúa cỏ mới ở bước khảo sát. Chưa huấn luyện YOLO, U-Net hoặc thử nghiệm thiết bị ngoài ruộng.
 
+## Mô phỏng vùng bảo vệ cây trồng
+
+**Nếu bỏ qua các điểm nghi là cỏ nằm sát cây trồng, mô hình sẽ tránh được bao nhiêu lỗi và mất bao nhiêu cỏ thật?** Đây là phép lọc sau phân vùng trên ảnh, chưa thử nghiệm thiết bị. Các con số là số pixel, không phải số cây hoặc tỷ lệ cây bị tổn thương.
+
+| Ảnh lạc 0033 | Không lọc | Bán kính 1 pixel | Bán kính 3 pixel |
+|---|---|---|---|
+| ![Ảnh đầu vào](samples/0033.png) | ![Chưa lọc](guard/0033_r0.png) | ![Vùng đệm 1 pixel](guard/0033_r1.png) | ![Vùng đệm 3 pixel](guard/0033_r3.png) |
+
+**Chú giải riêng cho các bản đồ quyết định.** Xanh lá là cây trồng dự đoán, xanh dương là phần nền trong vùng bảo vệ, vàng là pixel cỏ được giữ lại và đỏ là dự đoán cỏ bị loại. Đỏ có thể là cỏ thật hoặc cây trồng bị nhận nhầm. Xem thêm [15 bản đồ của ba ảnh](guard/) và [nhãn thật ảnh 0033](results/0033_truth.png).
+
+### Thiết kế thí nghiệm
+
+[guard.py](guard.py) huấn luyện lại ExtraTrees với 18 đặc trưng, seed 42 và cách chia tập của hai thí nghiệm gốc. Chương trình kiểm tra từng ma trận nhầm lẫn trước khi lọc với CSV đã lưu. Cả 80 ảnh lạc và 20 ảnh cà rốt đều khớp.
+
+Với mỗi pixel dự đoán là cỏ, tính khoảng cách Euclid đến pixel cây trồng dự đoán gần nhất trên ảnh 160 × 120. Chỉ giữ pixel có khoảng cách lớn hơn bán kính và điểm cỏ đạt ngưỡng. Nếu không phát hiện cây trồng thì không có vùng đệm. Nhãn thật chỉ dùng để chấm điểm. Bán kính 0, 1, 2, 3, 5 pixel kết hợp với ngưỡng 0, 0,5, 0,6, 0,7 tạo 20 cấu hình mỗi bộ. Đây là khảo sát mô tả trên tập thử đã dùng trước đó.
+
+| Bộ ảnh | Bán kính (px) | Ngưỡng | Pixel cây chọn nhầm | Pixel cỏ chọn đúng | Recall cỏ | Giữ lại so với cỏ đúng ban đầu |
+|---|---:|---:|---:|---:|---:|---:|
+| Lạc | 0 | 0 | 2.128 | 14.617 | 26,00% | 100% |
+| Lạc | 1 | 0 | 757 | 10.031 | 17,85% | 68,63% |
+| Lạc | 2 | 0 | 483 | 7.601 | 13,52% | 52,00% |
+| Lạc | 3 | 0 | 326 | 5.801 | 10,32% | 39,69% |
+| Lạc | 5 | 0 | 157 | 3.894 | 6,93% | 26,64% |
+| Lạc | 1 | 0,5 | 368 | 7.012 | 12,47% | 47,97% |
+| Cà rốt | 0 | 0 | 3.787 | 18.829 | 87,92% | 100% |
+| Cà rốt | 1 | 0 | 2.400 | 17.915 | 83,66% | 95,15% |
+| Cà rốt | 3 | 0 | 1.121 | 16.284 | 76,04% | 86,48% |
+| Cà rốt | 5 | 0 | 520 | 14.537 | 67,88% | 77,21% |
+
+Bán kính 3 pixel giảm số pixel cây bị chọn nhầm **84,68% trên lạc** và **70,40% trên cà rốt** so với chưa lọc. Tuy nhiên trên lạc, bộ lọc loại cả 8.816 pixel cỏ đúng. Không thể suy ra khoảng cách an toàn thực địa từ bán kính pixel. Điểm mô hình chưa hiệu chuẩn. Chưa đánh giá độc lập trên ruộng mới.
+
+### Chạy lại
+
+Cài môi trường và tải Peanut cùng CWFID theo phần hướng dẫn bên dưới. Giữ nguyên hai CSV tham chiếu trong thư mục results. Từ thư mục gốc chạy:
+
+```bash
+python guard.py
+```
+
+- [Tổng hợp 40 cấu hình](guard/summary.csv) và [2.000 dòng theo từng ảnh](guard/per_image.csv). Tỷ lệ trong CSV nằm trong khoảng 0–1.
+- `crop_error_reduction` đo mức giảm tương đối của số pixel cây bị chọn nhầm so với chưa lọc. `weed_retention` chia cho số pixel cỏ tìm đúng ban đầu, còn `recall` chia cho tổng pixel cỏ thật.
+- Bản đồ PNG dùng ngưỡng 0. Thay đổi bán kính không làm mô hình học lại. Hình phái sinh từ Peanut theo CC BY-SA 4.0, nguồn ở cuối trang.
+- Bước tiếp theo là chụp thử 100–200 ảnh bằng điện thoại hoặc máy ảnh ở ruộng, vườn địa phương, bổ sung dữ liệu công khai tương tự và giữ riêng một địa điểm để kiểm tra.
+
 ## Ảnh minh họa từ ruộng lạc gần Đà Nẵng
 
 Trong hai cột bên phải, **đỏ là cỏ**, **xanh lá là lạc**, **đen là nền**. Nhấp vào từng ảnh để xem riêng. Mặt nạ có kích thước 160 × 120 pixel.
