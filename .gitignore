@@ -1,0 +1,6 @@
+dataset/
+SRD-YOLO/
+Peanut-dataset/
+weed-datasets/
+__pycache__/
+.venv/

@@ -1,0 +1,1494 @@
+source,path,label,prediction
+radish,weed-datasets/radish weed datasets/weed/0167_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/radish/0174_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/weed/077_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/radish/0200_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/radish/067_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/radish/09_image.png,radish,weed
+radish,weed-datasets/radish weed datasets/weed/059_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/radish/099_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/radish/022_image.png,radish,weed
+radish,weed-datasets/radish weed datasets/weed/021_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/radish/0171_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/radish/01_image.png,radish,weed
+radish,weed-datasets/radish weed datasets/radish/046_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/weed/029_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/radish/084_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/weed/0144_image.png,weed,radish
+radish,weed-datasets/radish weed datasets/weed/0165_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/radish/032_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/weed/075_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/radish/0113_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/radish/023_image.png,radish,weed
+radish,weed-datasets/radish weed datasets/weed/0111_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/radish/0164_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/weed/044_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/radish/0198_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/weed/080_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/weed/08_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/radish/0153_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/radish/047_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/radish/050_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/weed/064_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/weed/039_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/radish/097_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/radish/0101_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/weed/0101_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/weed/087_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/radish/068_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/radish/0187_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/weed/0166_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/radish/0158_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/radish/0151_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/weed/0168_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/radish/075_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/weed/032_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/radish/014_image.png,radish,weed
+radish,weed-datasets/radish weed datasets/radish/015_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/radish/0120_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/weed/072_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/radish/089_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/radish/0188_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/weed/0136_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/radish/038_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/weed/063_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/radish/0191_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/radish/0155_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/radish/011_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/radish/092_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/weed/0178_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/weed/078_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/weed/0189_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/weed/0174_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/weed/0152_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/weed/0185_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/weed/095_image.png,weed,weed
+radish,weed-datasets/radish weed datasets/radish/0139_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/radish/069_image.png,radish,radish
+radish,weed-datasets/radish weed datasets/weed/085_image.png,weed,radish
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0288.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0604.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/064_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/0124_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0645.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0667.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0264_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/0131_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0348.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0646.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0187_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/0196_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0640.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0467.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0513.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0743.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0553.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0125_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0784.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/079_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0376.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0488.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/073_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/0183_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0651.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0194_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/028_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0490.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0596.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0506.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0181_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0673.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0366.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0258_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0616.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0398.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0420.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0544.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/046_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/0244_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/068_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0328.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0715.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0594.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0515.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0102_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/051_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/044_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0660.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0309.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0383.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0761.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0178_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0542.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0768.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0387.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0760.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0344.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0179_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/035_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0620.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0347.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0688.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0451.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0571.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0449.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0570.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/015_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0433.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0558.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0429.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0123_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0788.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0252_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0384.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0747.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0686.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0345.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0801.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0690.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0745.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0737.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0254_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0349.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0577.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0229_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0644.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/098_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0461.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0112_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/0173_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0343.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0475.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0288_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0460.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0574.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0470.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/090_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0798.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0337.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0283_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0631.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0121_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/023_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0492.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0609.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0664.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0240_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0607.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/072_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/0237_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/004_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/057_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0614.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/045_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/0270_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/061_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/084_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0759.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0782.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0489.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0536.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0790.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0395.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0225_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0721.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0729.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0502.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0266_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/0150_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0353.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0564.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0794.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0253_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/053_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0404.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0401.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0518.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0775.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0758.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0195_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/022_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0610.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0130_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0308.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0552.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/031_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0491.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0301.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0106_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0565.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0176_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0649.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0629.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0296_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/weed/062_image.png,weed,weed
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0702.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/lettuce/IMG_0560.JPG,lettuce,lettuce
+lettuce,weed-datasets/lettuce weed datasets/weed/0103_image.png,weed,weed
+lettuce,weed-datasets/radish weed datasets/weed/0167_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/0174_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/077_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/0200_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/067_image.png,lettuce,weed
+lettuce,weed-datasets/radish weed datasets/radish/09_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/059_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/099_image.png,lettuce,weed
+lettuce,weed-datasets/radish weed datasets/radish/022_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/021_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/0171_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/01_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/046_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/029_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/084_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/0144_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/0165_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/032_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/075_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/0113_image.png,lettuce,weed
+lettuce,weed-datasets/radish weed datasets/radish/023_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/0111_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/0164_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/044_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/0198_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/080_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/08_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/0153_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/047_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/050_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/064_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/039_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/097_image.png,lettuce,weed
+lettuce,weed-datasets/radish weed datasets/radish/0101_image.png,lettuce,weed
+lettuce,weed-datasets/radish weed datasets/weed/0101_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/087_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/068_image.png,lettuce,weed
+lettuce,weed-datasets/radish weed datasets/radish/0187_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/0166_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/0158_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/0151_image.png,lettuce,weed
+lettuce,weed-datasets/radish weed datasets/weed/0168_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/075_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/032_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/014_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/015_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/0120_image.png,lettuce,weed
+lettuce,weed-datasets/radish weed datasets/weed/072_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/089_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/0188_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/0136_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/038_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/063_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/0191_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/0155_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/011_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/092_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/0178_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/078_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/0189_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/0174_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/0152_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/0185_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/weed/095_image.png,weed,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/0139_image.png,lettuce,lettuce
+lettuce,weed-datasets/radish weed datasets/radish/069_image.png,lettuce,weed
+lettuce,weed-datasets/radish weed datasets/weed/085_image.png,weed,lettuce
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_155615.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_161542.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4215.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164215.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3054.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164427.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_081655.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_153838.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4261.jpg,bluegrass,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4822.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0408.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5306.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5275.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/STA40824.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5407.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154426.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_084200.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4735.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_161221.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_153930.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_065829.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3578.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4750.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_085116.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_095633.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0313.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165607.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0221.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_085129.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4492.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3943.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3049.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5182.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5354.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_095027.jpg,sedge,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_104358.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_161408.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084209.jpg,sedge,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082319.jpg,corn,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082501.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_071152.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4470.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_2913.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_4986.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164217.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4220.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0245.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_095418.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3691.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160131.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0257.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082850.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160128.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4718.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_074513.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_104027.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3116.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_100546.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_162550.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/STA40995.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_081242.jpg,corn,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_103039.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_080206.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165900.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_084212.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_2818.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0323.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_083429.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_085235.jpg,chenopodium album,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_4989.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_081953.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/STA40996.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4427.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_155501.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_103646.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164904.jpg,chenopodium album,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0199.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4387.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3831.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075212.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165317.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4009.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_5001.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_0604.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3308.jpg,corn,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3068.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3426.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_074447.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_100742.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5326.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3060.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5440.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5251.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_3401.jpg,corn,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0120.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_100527.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160017.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_0558.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_073014.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4119.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0399.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0424.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075319.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_104034.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3172.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3230.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3589.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_102941.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_103332.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3125.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_074705.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_161914.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5443.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_161916.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5253.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_3171.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075337.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_081114.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0336.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0418.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_2805.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_081938.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084224.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0437.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_3283.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0204.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_155109.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_081643.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5355.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_100048.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_075710.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_095916.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_095410.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5339.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_085529.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_162903.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3174.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4114.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_2857.jpg,corn,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0298.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_083056.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_2752.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4675.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4719.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/STA40806.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_101950.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_161346.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_0602.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5384.jpg,chenopodium album,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075923.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3169.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5429.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_3579.jpg,corn,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075310.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_073814.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4618.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_163319.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3162.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/STA40847.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4624.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5496.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082729.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_100426.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_085420.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0422.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4674.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_0543.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_073741.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082036.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_074711.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3045.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_080033.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4166.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_2965.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_2762.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_072056.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_2552.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_084910.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154636.jpg,chenopodium album,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3901.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164150.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164956.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4391.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_155241.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_4971.jpg,sedge,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0315.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5495.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_100750.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/STA40833.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_095041.jpg,sedge,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3073.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164734.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4540.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0215.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5232.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5445.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5161.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_4987.jpg,sedge,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5414.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3182.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0157.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165032.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_074213.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3026.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3560.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160414.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_2788.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160527.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0041.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0154.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_080414.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_0534.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3679.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5473.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_085001.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4363.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_072648.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_103202.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5351.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0153.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3745.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4779.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_162833.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3775.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_3321.jpg,corn,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_081436.jpg,corn,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_0518.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_070844.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165733.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_071438.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_073313.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4842.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5275.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0124.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_101030.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_082002.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3776.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165734.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160719.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_100702.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_073026.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/STA41321.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165000.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_081758.jpg,sedge,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_2817.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082024.jpg,corn,sedge
+corn,weed-datasets/corn weed datasets/corn/STA40817.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164250.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_101355.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4236.jpg,bluegrass,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0150.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4771.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3128.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4626.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_155543.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0412.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_3167.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_075100.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164052.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4371.jpg,bluegrass,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5509.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3961.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_0603.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5335.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_084204.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5357.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4454.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_103641.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_2920.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154014.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_065852.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_082613.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160547.jpg,chenopodium album,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5350.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_0592.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_075725.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/STA40857.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5421.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_2876.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0009.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_2653.jpg,cirsium setosum,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5514.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_082623.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_081420.jpg,corn,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4752.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_2787.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3436.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084650.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165600.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_4956.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4586.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5274.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4373.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_2795.jpg,corn,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_081640.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4449.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_083859.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_074356.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_085236.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_085036.jpg,chenopodium album,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164615.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3510.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_2915.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4431.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_085313.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4167.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/STA40867.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3551.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_100008.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4198.jpg,bluegrass,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084645.jpg,sedge,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5403.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_102043.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_065811.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_080308.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0112.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_085157.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084439.jpg,sedge,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084232.jpg,sedge,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4777.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0096.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_083124.jpg,sedge,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4873.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4078.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075015.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154428.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4077.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5244.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3698.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3930.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_2772.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_084250.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_101504.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_072108.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4639.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/STA41331.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_102434.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3749.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4748.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_083258.jpg,sedge,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164412.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165029.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/STA41126.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_162314.jpg,chenopodium album,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4667.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160410.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_2852.jpg,corn,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_103011.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0065.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_162129.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/STA40830.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3238.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_073112.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4643.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5288.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_102023.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3514.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_2958.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/STA40852.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0212.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0014.jpg,bluegrass,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4696.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_083341.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_071441.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4075.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3862.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3756.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_070316.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4013.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0445.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_083554.jpg,sedge,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_4931.jpg,sedge,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_083127.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4660.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4527.jpg,cirsium setosum,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_083131.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/STA40887.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4666.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5162.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_070244.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5330.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3429.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_2878.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084634.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3120.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_073651.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_073932.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_073029.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_081228.jpg,corn,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0441.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_3390.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_070954.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3344.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5273.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4812.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160634.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_083456.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_070625.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0022.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4313.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_0551.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3947.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5386.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_081657.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4452.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5334.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5464.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5210.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3823.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0427.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_102159.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4593.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5364.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4411.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_2768.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_070039.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_071609.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_082313.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/STA41003.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4837.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_085339.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075214.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_162320.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0295.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0317.jpg,bluegrass,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5436.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_101952.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_081258.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_102235.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_2921.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_070847.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/STA41323.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5413.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3291.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4234.jpg,bluegrass,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5427.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_074145.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160102.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4802.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3018.jpg,corn,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5325.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0021.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0166.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_0553.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075530.jpg,sedge,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_0597.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5376.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3992.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5268.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/STA40873.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_095728.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_100014.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_084454.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_072710.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3791.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4865.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_081055.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_071045.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5295.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0231.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3840.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5154.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_072906.jpg,cirsium setosum,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4271.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_074632.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0475.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_0568.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3769.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084543.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_102407.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3687.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4360.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_162910.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_0548.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160303.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_0535.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_0502.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4833.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_2982.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4229.jpg,bluegrass,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_2948.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3719.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5278.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_095037.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084501.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154831.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3594.jpg,corn,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_073006.jpg,sedge,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_162928.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3121.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4211.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_100833.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5422.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_2879.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4228.jpg,bluegrass,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3929.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165117.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075333.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3976.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0135.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5394.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_103005.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_0531.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_083604.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154908.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4861.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164130.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084533.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5456.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3077.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3927.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_085604.jpg,chenopodium album,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4646.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_081923.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3292.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_082134.jpg,sedge,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/STA41297.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4200.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5374.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5310.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5302.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160958.jpg,chenopodium album,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082246.jpg,corn,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_0601.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084531.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0222.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_083347.jpg,cirsium setosum,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5552.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_104400.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5304.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3933.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4102.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_074400.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154357.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_2861.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_102223.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154518.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3438.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_074211.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_103328.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082852.jpg,corn,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_0498.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4640.jpg,cirsium setosum,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3914.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0200.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154758.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_073022.jpg,sedge,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5256.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164247.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4230.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_100101.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_074907.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4247.jpg,bluegrass,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/STA40916.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3868.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_3468.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082754.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_2874.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_070057.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084129.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_071110.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4342.jpg,bluegrass,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154513.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_102601.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_161901.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4233.jpg,bluegrass,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_081915.jpg,sedge,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164547.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4240.jpg,bluegrass,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3358.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3948.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160505.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3328.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5414.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4227.jpg,bluegrass,sedge
+corn,weed-datasets/corn weed datasets/corn/STA40999.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_081706.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154646.jpg,chenopodium album,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_155447.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4699.jpg,cirsium setosum,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5408.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_3324.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4920.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082913.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_083442.jpg,cirsium setosum,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_085600.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5362.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4060.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/STA41127.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_161227.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_085004.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_4933.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5250.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_3190.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4811.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3884.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160002.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165048.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3011.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_071357.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154119.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_071132.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084629.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_074601.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160006.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_074406.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5339.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082301.jpg,corn,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3012.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160509.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4374.jpg,bluegrass,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4557.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5483.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165044.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_161437.jpg,chenopodium album,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_072934.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_155635.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0241.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4795.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_081212.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_081940.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4319.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4480.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0287.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4145.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4400.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3847.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_065921.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_4959.jpg,sedge,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0113.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4753.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3923.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154828.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0263.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_074152.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3403.jpg,corn,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_074515.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3007.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_080433.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084553.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4131.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_2785.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_4950.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5477.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3500.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4185.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_085424.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/STA40880.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_101402.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5320.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4196.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4323.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164208.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5455.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5481.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_155912.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_161015.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_2973.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_085758.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4553.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5509.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_071053.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3683.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_083810.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3107.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4874.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4235.jpg,bluegrass,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_081852.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4892.jpg,cirsium setosum,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_2814.jpg,corn,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_082553.jpg,sedge,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4192.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_095925.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084630.jpg,sedge,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_085525.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0307.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5491.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160624_094431.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_095530.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160913.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154532.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4039.jpg,cirsium setosum,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4649.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_161848.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_162456.jpg,chenopodium album,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_073732.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3322.jpg,corn,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160113.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4293.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_2765.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/STA40886.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0406.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4036.jpg,cirsium setosum,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165903.jpg,chenopodium album,sedge
+corn,weed-datasets/corn weed datasets/corn/STA40903.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4248.jpg,bluegrass,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4911.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_162738.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160907.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_075630.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3838.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_100327.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5381.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_3362.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_161021.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_100011.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165930.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082352.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0088.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4644.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164611.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_155639.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3166.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164523.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4512.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_075736.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4571.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165147.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160301.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3102.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3181.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075511.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_081704.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5385.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_083702.jpg,sedge,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_155611.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084659.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_085547.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_101354.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3256.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_070959.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_081205.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3454.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3777.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/STA41337.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4723.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5461.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3451.jpg,corn,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165418.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3876.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4747.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0400.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0054.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_083550.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154638.jpg,chenopodium album,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5422.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4290.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_095318.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_072027.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_073945.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4005.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_0607.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_2999.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_4977.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3837.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154911.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_074322.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164404.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0443.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4336.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_100953.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_2912.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4112.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4471.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_162145.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5343.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154657.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_081306.jpg,corn,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0217.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_082544.jpg,sedge,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160248.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_072215.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075613.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4466.jpg,cirsium setosum,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160044.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5420.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4820.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_070856.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_102328.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_074553.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3562.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_071600.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154602.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165628.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4462.jpg,cirsium setosum,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_065826.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3020.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_082241.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3081.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3032.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4838.jpg,cirsium setosum,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5528.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_070942.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0270.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_081519.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4831.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_082246.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/STA40914.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_4981.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5254.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082723.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0171.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5225.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_081840.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_085548.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5169.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3921.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5187.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0338.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_073738.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4479.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_163412.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3416.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3210.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3022.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5433.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_082414.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0234.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075528.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5351.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164500.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0035.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165121.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154553.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3795.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164003.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4650.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_082618.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3431.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4900.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3235.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082204.jpg,corn,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_081312.jpg,corn,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4274.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_0606.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_084216.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3101.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_2774.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160416.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3050.jpg,corn,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_104244.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_0579.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5301.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075206.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084142.jpg,sedge,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165825.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4084.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4522.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164026.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0176.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5482.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/STA40912.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_080002.jpg,sedge,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_070041.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_103017.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3281.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4066.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_073344.jpg,sedge,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160624_094435.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3056.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_081657.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_080453.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0366.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_083434.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4076.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164450.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165225.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5548.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3853.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5506.jpg,chenopodium album,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_2886.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5505.jpg,chenopodium album,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_075204.jpg,cirsium setosum,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4357.jpg,bluegrass,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0423.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0158.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_2934.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154704.jpg,chenopodium album,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3891.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5464.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/STA41273.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_162548.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_102826.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_083155.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3141.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164006.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_2807.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3014.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4401.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160326.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3811.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164425.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4757.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_080442.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_081508.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_085010.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_161910.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160137.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_161156.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3309.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082419.jpg,corn,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3352.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3159.jpg,corn,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_155427.jpg,chenopodium album,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_085138.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3522.jpg,corn,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_080311.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/STA40877.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3440.jpg,corn,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_155640.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_161342.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075447.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_161257.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_083054.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3164.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3554.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_083416.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5174.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_3175.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3214.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5458.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_163247.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4345.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160544.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075306.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_2884.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4252.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_2812.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4635.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3365.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_072922.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160204.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4473.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5536.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4769.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_072951.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3248.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3983.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4289.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0280.jpg,bluegrass,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_083503.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3508.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082727.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3544.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_2995.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4871.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084706.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0405.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075659.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_083819.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_4947.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3039.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3126.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3180.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5289.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5278.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_4978.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_081120.jpg,sedge,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5524.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5226.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4150.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3704.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_3552.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_161836.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_084443.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5510.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_2882.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5527.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082719.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5346.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4193.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4913.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0216.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_155459.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_081819.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082708.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165205.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5478.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_102527.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5188.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5259.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_082316.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160524.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_100005.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084716.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3249.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165542.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_095535.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/STA41341.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0271.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_2620.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5430.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3941.jpg,cirsium setosum,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_2903.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_074402.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3184.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_075228.jpg,cirsium setosum,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_165749.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_5002.jpg,sedge,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5380.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4727.jpg,cirsium setosum,bluegrass
+corn,weed-datasets/corn weed datasets/corn/STA40856.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0364.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4304.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4568.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4575.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4630.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3109.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0248.jpg,bluegrass,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5389.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_0484.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4370.jpg,bluegrass,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154556.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4463.jpg,cirsium setosum,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5429.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4212.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_102943.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4602.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_083302.jpg,sedge,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_081517.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3017.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0125.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_3080.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_4949.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3994.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_2638.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160914.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_072821.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154007.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_2983.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5368.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_081828.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3052.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3192.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0015.jpg,bluegrass,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5375.jpg,chenopodium album,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_102439.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075909.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0139.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_080455.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3154.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3953.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4853.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_102655.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075657.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_100756.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4390.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_104042.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_070746.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/STA40891.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3332.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4844.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4866.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_073429.jpg,cirsium setosum,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_2959.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_071538.jpg,cirsium setosum,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_4968.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160628.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3259.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164440.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164742.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_082157.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075712.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4889.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4277.jpg,bluegrass,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4565.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/STA40876.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_2623.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5522.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082720.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4040.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3903.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3119.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3998.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/STA40850.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4415.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_162711.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154456.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_100244.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_084248.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0104.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_085132.jpg,chenopodium album,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0002.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075450.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4341.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_3839.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_081955.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4860.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_161324.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_085211.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_100551.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5327.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164516.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3186.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_073818.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_162717.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_084420.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4507.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_0522.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5358.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_3304.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_081235.jpg,corn,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4170.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0220.jpg,bluegrass,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3457.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_070551.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_085506.jpg,chenopodium album,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3516.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5412.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164718.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5491.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5323.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_071739.jpg,cirsium setosum,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_071119.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160604.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_075120.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3313.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3973.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_070622.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_084459.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4101.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0358.jpg,bluegrass,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5418.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_072323.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4120.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_2970.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5361.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5465.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5347.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5449.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_074153.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164048.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0037.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4437.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_104046.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_073609.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5367.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4539.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3228.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_102827.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_065833.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5473.jpg,chenopodium album,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5419.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4918.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082905.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/STA40853.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_083928.jpg,cirsium setosum,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_074415.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5171.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0421.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_083432.jpg,sedge,cirsium setosum
+corn,weed-datasets/corn weed datasets/corn/IMG_3452.jpg,corn,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_155424.jpg,chenopodium album,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_163111.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154216.jpg,chenopodium album,bluegrass
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075516.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5279.jpg,chenopodium album,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_070306.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_163328.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4035.jpg,cirsium setosum,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_4980.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3904.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5292.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_085927.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0092.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0099.jpg,bluegrass,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_4960.jpg,sedge,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0351.jpg,bluegrass,sedge
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_154707.jpg,chenopodium album,bluegrass
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_074429.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_070501.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_072411.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_160726.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_070803.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_0413.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164156.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160624_100705.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5466.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_162827.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4647.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_082442.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/IMG_3261.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_2954.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_20160626_164017.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_073709.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_3949.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_5396.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_3444.jpg,corn,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_3277.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/corn/IMG_3205.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/bluegrass/IMG_4303.jpg,bluegrass,bluegrass
+corn,weed-datasets/corn weed datasets/corn/IMG_3177.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/sedge/IMG_4943.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4689.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/chenopodium album/IMG_5342.jpg,chenopodium album,chenopodium album
+corn,weed-datasets/corn weed datasets/corn/IMG_20160628_082314.jpg,corn,corn
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_20160702_072343.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/cirsium setosum/IMG_4189.jpg,cirsium setosum,cirsium setosum
+corn,weed-datasets/corn weed datasets/sedge/IMG_20160626_075646.jpg,sedge,sedge
+corn,weed-datasets/corn weed datasets/corn/STA41310.jpg,corn,corn
